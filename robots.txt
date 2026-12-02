@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://greencollectivegroup.com/sitemap.xml
